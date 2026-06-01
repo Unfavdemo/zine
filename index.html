@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Know your employment rights — FMLA, PA civic duty, NLRA, and whistleblower protections. Worker education zine."
+    />
+    <title>WORKER RIGHTS ZINE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&family=Permanent+Marker&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="zine-grain">
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[10000] focus:border-4 focus:border-black focus:bg-accent-yellow focus:px-4 focus:py-2 focus:font-display focus:uppercase"
+    >
+      Skip to content
+    </a>
+
+    <!-- Hero -->
+    <header class="hero-torn border-b-4 border-black bg-accent-yellow px-4 py-16 md:py-24">
+      <div class="mx-auto max-w-6xl">
+        <p class="zine-label mb-4 rotate-1 bg-black text-accent-yellow inline-block px-2 py-1">
+          Issue №1 — Worker Ed
+        </p>
+        <h1 class="font-display text-4xl leading-none md:text-7xl lg:text-8xl">
+          YOUR JOB.<br />
+          YOUR RIGHTS.<br />
+          <span class="font-scribble text-accent-red">NO FINE PRINT.</span>
+        </h1>
+        <p class="mt-6 max-w-2xl text-lg md:text-xl font-semibold leading-relaxed">
+          This zine breaks down four laws that protect real workers—not bosses. Read it.
+          Share it. <strong>This is education, not legal advice.</strong>
+        </p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="#checklist" class="zine-btn">Start checklist</a>
+          <a href="#quiz" class="zine-btn bg-black text-accent-yellow hover:bg-white hover:text-black">
+            Take the quiz
+          </a>
+          <a href="/print.html" class="zine-btn border-dashed">
+            One-page print
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Taped sticky nav -->
+    <nav
+      id="main-nav"
+      class="sticky top-0 z-50 border-b-4 border-black bg-newsprint/95 backdrop-blur-sm px-4 py-3"
+      aria-label="Page sections"
+    >
+      <div class="mx-auto max-w-6xl">
+        <div class="zine-tape-nav mx-auto max-w-4xl px-4 py-3 pt-5">
+          <div class="flex items-center justify-between gap-4">
+            <span class="font-display text-xs uppercase tracking-widest md:text-sm">Know Your Rights</span>
+            <button
+              id="nav-toggle"
+              type="button"
+              class="zine-btn min-h-9 px-3 py-2 text-xs md:hidden"
+              aria-expanded="false"
+              aria-controls="nav-panel"
+            >
+              Menu
+            </button>
+          </div>
+          <div
+            id="nav-panel"
+            class="mt-3 hidden flex-col gap-2 md:mt-4 md:flex md:flex-row md:flex-wrap md:justify-center md:gap-2"
+          >
+            <a href="#fmla" data-section="fmla" class="nav-link zine-btn min-h-9 px-3 py-2 text-xs">FMLA</a>
+            <a href="#civic" data-section="civic" class="nav-link zine-btn min-h-9 px-3 py-2 text-xs">Civic Duty</a>
+            <a href="#nlra" data-section="nlra" class="nav-link zine-btn min-h-9 px-3 py-2 text-xs">NLRA</a>
+            <a href="#whistleblower" data-section="whistleblower" class="nav-link zine-btn min-h-9 px-3 py-2 text-xs">Whistleblower</a>
+            <a href="#checklist" data-section="checklist" class="nav-link zine-btn min-h-9 px-3 py-2 text-xs">Checklist</a>
+            <a href="#quiz" data-section="quiz" class="nav-link zine-btn min-h-9 px-3 py-2 text-xs">Quiz</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main-content" class="mx-auto max-w-6xl px-4 py-12 md:py-16">
+      <!-- FMLA -->
+      <section
+        id="fmla"
+        data-accent="yellow"
+        aria-labelledby="fmla-heading"
+        class="mb-20 scroll-mt-28 lg:grid lg:grid-cols-12 lg:gap-8"
+      >
+        <div class="lg:col-span-5 lg:pt-8">
+          <span class="zine-badge zine-rotate -rotate-2 bg-accent-yellow">Federal Law</span>
+          <h2 id="fmla-heading" class="mt-4 font-display text-3xl uppercase md:text-5xl">
+            FMLA
+          </h2>
+          <p class="mt-2 font-scribble text-2xl text-accent-red md:text-3xl">
+            Life Happens. Your Job Can Wait.
+          </p>
+        </div>
+        <div class="mt-8 lg:col-span-7 lg:mt-0">
+          <article class="zine-card zine-card-hover zine-rotate group p-6 md:p-8">
+            <p class="zine-chip-fact mb-4">[FACT]</p>
+            <p class="text-base md:text-lg leading-relaxed">
+              The <strong>Family and Medical Leave Act (FMLA)</strong> gives eligible employees at
+              companies with <strong>50 or more workers</strong> up to
+              <strong>12 weeks of unpaid, job-protected leave</strong> per year for:
+            </p>
+            <ul class="mt-4 list-inside list-disc space-y-2 text-base md:text-lg">
+              <li>Birth or adoption of a child</li>
+              <li>Your own serious illness</li>
+              <li>Caring for an immediate family member with a serious health condition</li>
+            </ul>
+            <blockquote class="mt-6 border-l-4 border-black pl-4 font-display text-sm uppercase md:text-base">
+              "Your job should still be there when life knocks you sideways."
+            </blockquote>
+            <p class="zine-chip-warn mt-6">[WATCH OUT]</p>
+            <p class="mt-2 text-sm md:text-base">
+              Not everyone qualifies on day one—you generally need 12 months with the employer and
+              1,250 hours worked in the past year. Some states offer paid family leave on top of FMLA.
+            </p>
+          </article>
+
+          <div class="mt-6" data-accordion-group>
+            <h3 class="zine-label mb-3">Quick Facts</h3>
+            <button
+              type="button"
+              class="zine-accordion-btn w-full"
+              aria-expanded="false"
+              aria-controls="fmla-panel-1"
+              id="fmla-acc-1"
+            >
+              <span>Who is eligible?</span>
+              <span class="accordion-icon font-mono text-xl" aria-hidden="true">+</span>
+            </button>
+            <div id="fmla-panel-1" class="zine-accordion-panel" hidden role="region" aria-labelledby="fmla-acc-1">
+              <p>
+                Employers with 50+ employees within 75 miles; you've worked 12 months (not necessarily
+                consecutive) and 1,250 hours in the last 12 months. Special rules apply for airline
+                flight crews.
+              </p>
+            </div>
+
+            <button
+              type="button"
+              class="zine-accordion-btn mt-3 w-full"
+              aria-expanded="false"
+              aria-controls="fmla-panel-2"
+              id="fmla-acc-2"
+            >
+              <span>Unpaid—but job-protected?</span>
+              <span class="accordion-icon font-mono text-xl" aria-hidden="true">+</span>
+            </button>
+            <div id="fmla-panel-2" class="zine-accordion-panel" hidden role="region" aria-labelledby="fmla-acc-2">
+              <p>
+                Yes. Federal FMLA leave is unpaid, but your employer must return you to the same or an
+                equivalent job. They may require you to use paid vacation or sick time concurrently.
+              </p>
+            </div>
+
+            <button
+              type="button"
+              class="zine-accordion-btn mt-3 w-full"
+              aria-expanded="false"
+              aria-controls="fmla-panel-3"
+              id="fmla-acc-3"
+            >
+              <span>What counts as a "serious health condition"?</span>
+              <span class="accordion-icon font-mono text-xl" aria-hidden="true">+</span>
+            </button>
+            <div id="fmla-panel-3" class="zine-accordion-panel" hidden role="region" aria-labelledby="fmla-acc-3">
+              <p>
+                Illnesses, injuries, or conditions involving inpatient care or continuing treatment by a
+                healthcare provider—pregnancy and childbirth typically qualify. When in doubt, get
+                documentation from your doctor.
+              </p>
+            </div>
+          </div>
+        </div>
+        <aside class="hidden lg:col-span-12 lg:block lg:-mt-8">
+          <p class="font-scribble text-4xl text-accent-yellow opacity-40 rotate-6 text-right pr-8">
+            12 weeks. job protected.
+          </p>
+        </aside>
+      </section>
+
+      <!-- Civic Duty PA -->
+      <section
+        id="civic"
+        data-accent="red"
+        aria-labelledby="civic-heading"
+        class="mb-20 scroll-mt-28 lg:grid lg:grid-cols-12 lg:gap-8"
+      >
+        <div class="order-2 lg:order-1 lg:col-span-7">
+          <article class="zine-card zine-card-hover zine-rotate-alt group p-6 md:p-8 md:ml-8">
+            <p class="zine-chip-fact mb-4 bg-accent-red text-white border-white">[FACT — PA]</p>
+            <p class="text-base md:text-lg leading-relaxed">
+              In <strong>Pennsylvania</strong>, your employer <strong>cannot fire, discipline, or threaten</strong>
+              you for missing work because you:
+            </p>
+            <ul class="mt-4 list-inside list-disc space-y-2 text-base md:text-lg">
+              <li><strong>Serve on a jury</strong> (jury duty is civic duty—not a personal day scam)</li>
+              <li>Are a <strong>crime victim</strong> responding to a subpoena or attending court</li>
+            </ul>
+            <blockquote class="mt-6 border-l-4 border-accent-red pl-4 font-display text-sm uppercase">
+              "Democracy beats your desk job. Show up for court—they can't punish you for it."
+            </blockquote>
+          </article>
+
+          <div class="mt-6 md:ml-8" data-accordion-group>
+            <h3 class="zine-label mb-3">Quick Facts</h3>
+            <button
+              type="button"
+              class="zine-accordion-btn w-full"
+              aria-expanded="false"
+              aria-controls="civic-panel-1"
+              id="civic-acc-1"
+            >
+              <span>What if my boss threatens me?</span>
+              <span class="accordion-icon font-mono text-xl" aria-hidden="true">+</span>
+            </button>
+            <div id="civic-panel-1" class="zine-accordion-panel" hidden role="region" aria-labelledby="civic-acc-1">
+              <p>
+                Document everything: dates, names, what was said. Keep your jury summons or court
+                paperwork. You may have legal remedies—consider contacting PA Labor & Industry or an
+                employment attorney.
+              </p>
+            </div>
+
+            <button
+              type="button"
+              class="zine-accordion-btn mt-3 w-full"
+              aria-expanded="false"
+              aria-controls="civic-panel-2"
+              id="civic-acc-2"
+            >
+              <span>What should I keep?</span>
+              <span class="accordion-icon font-mono text-xl" aria-hidden="true">+</span>
+            </button>
+            <div id="civic-panel-2" class="zine-accordion-panel" hidden role="region" aria-labelledby="civic-acc-2">
+              <p>
+                Jury summons, proof of service, subpoenas, court schedules, and any employer emails or
+                texts about your absence. Paper trails win arguments.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="order-1 lg:order-2 lg:col-span-5 lg:text-right">
+          <span class="zine-badge zine-rotate rotate-2 bg-accent-red text-white inline-block">PA State Law</span>
+          <h2 id="civic-heading" class="mt-4 font-display text-3xl uppercase md:text-5xl">
+            Civic Duty
+          </h2>
+          <p class="mt-2 font-scribble text-2xl md:text-3xl">Democracy Over Desk Jobs.</p>
+        </div>
+      </section>
+
+      <!-- NLRA -->
+      <section
+        id="nlra"
+        data-accent="blue"
+        aria-labelledby="nlra-heading"
+        class="mb-20 scroll-mt-28 lg:grid lg:grid-cols-12 lg:gap-8"
+      >
+        <div class="lg:col-span-4">
+          <span class="zine-badge bg-accent-blue">Federal Law</span>
+          <h2 id="nlra-heading" class="mt-4 font-display text-3xl uppercase md:text-5xl">NLRA</h2>
+          <p class="mt-2 font-scribble text-2xl md:text-3xl">The Power of the Watercooler.</p>
+        </div>
+        <div class="lg:col-span-8">
+          <article class="zine-card zine-card-hover zine-rotate group p-6 md:p-8">
+            <p class="zine-chip-fact mb-4 bg-accent-blue">[FACT]</p>
+            <p class="text-base md:text-lg leading-relaxed">
+              The <strong>National Labor Relations Act (NLRA)</strong> applies to
+              <strong>most private-sector employees</strong>—not just official union members. It protects
+              <strong>"concerted activity"</strong>: when coworkers act together (or when one speaks for
+              others) about:
+            </p>
+            <ul class="mt-4 list-inside list-disc space-y-2">
+              <li>Pay and benefits</li>
+              <li>Working conditions and safety</li>
+              <li>Organizing or forming a union</li>
+            </ul>
+            <p class="mt-4 font-display text-sm uppercase">
+              Your boss cannot retaliate for protected group action.
+            </p>
+            <p class="zine-chip-warn mt-6">[WATCH OUT]</p>
+            <p class="mt-2 text-sm">
+              A lone complaint with no link to group action may not be protected. Supervisors and
+              independent contractors are generally excluded.
+            </p>
+          </article>
+
+          <div class="mt-6" data-accordion-group>
+            <h3 class="zine-label mb-3">Quick Facts</h3>
+            <button
+              type="button"
+              class="zine-accordion-btn w-full"
+              aria-expanded="false"
+              aria-controls="nlra-panel-1"
+              id="nlra-acc-1"
+            >
+              <span>Protected vs. not protected</span>
+              <span class="accordion-icon font-mono text-xl" aria-hidden="true">+</span>
+            </button>
+            <div id="nlra-panel-1" class="zine-accordion-panel" hidden role="region" aria-labelledby="nlra-acc-1">
+              <p>
+                <strong>Protected:</strong> Two coworkers comparing wages and planning to ask for a raise
+                together; a group refusing unsafe work as a group.<br /><br />
+                <strong>May not be protected:</strong> One employee's solo rant with no intent to involve
+                coworkers; purely personal disputes unrelated to work terms.
+              </p>
+            </div>
+
+            <button
+              type="button"
+              class="zine-accordion-btn mt-3 w-full"
+              aria-expanded="false"
+              aria-controls="nlra-panel-2"
+              id="nlra-acc-2"
+            >
+              <span>Who enforces this?</span>
+              <span class="accordion-icon font-mono text-xl" aria-hidden="true">+</span>
+            </button>
+            <div id="nlra-panel-2" class="zine-accordion-panel" hidden role="region" aria-labelledby="nlra-acc-2">
+              <p>
+                The National Labor Relations Board (NLRB) investigates unfair labor practices. File
+                within tight deadlines—don't wait months.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Whistleblower -->
+      <section
+        id="whistleblower"
+        data-accent="lime"
+        aria-labelledby="whistle-heading"
+        class="mb-20 scroll-mt-28 lg:grid lg:grid-cols-12 lg:gap-8"
+      >
+        <div class="lg:col-span-7">
+          <article class="zine-card zine-card-hover zine-rotate-alt group p-6 md:p-8">
+            <p class="zine-chip-fact mb-4">[FACT]</p>
+            <p class="text-base md:text-lg leading-relaxed">
+              <strong>State and federal whistleblower laws</strong> protect workers from retaliation when
+              they report illegal conduct to the <strong>right government agency</strong>, including:
+            </p>
+            <ul class="mt-4 list-inside list-disc space-y-2">
+              <li>Workplace safety violations (OSHA)</li>
+              <li>Environmental violations</li>
+              <li>Financial fraud (SEC, CFTC, etc.)</li>
+              <li>Healthcare fraud (where applicable)</li>
+            </ul>
+            <blockquote class="mt-6 border-l-4 border-black pl-4 font-display text-sm uppercase">
+              "See something, say something—to the government, not just your manager."
+            </blockquote>
+          </article>
+
+          <div class="mt-6" data-accordion-group>
+            <h3 class="zine-label mb-3">Quick Facts</h3>
+            <button
+              type="button"
+              class="zine-accordion-btn w-full"
+              aria-expanded="false"
+              aria-controls="wb-panel-1"
+              id="wb-acc-1"
+            >
+              <span>Do I have to tell my boss first?</span>
+              <span class="accordion-icon font-mono text-xl" aria-hidden="true">+</span>
+            </button>
+            <div id="wb-panel-1" class="zine-accordion-panel" hidden role="region" aria-labelledby="wb-acc-1">
+              <p>
+                Many laws protect reporting directly to agencies. Internal reporting may help in some
+                cases, but you are not always required to use the company hotline first.
+              </p>
+            </div>
+
+            <button
+              type="button"
+              class="zine-accordion-btn mt-3 w-full"
+              aria-expanded="false"
+              aria-controls="wb-panel-2"
+              id="wb-acc-2"
+            >
+              <span>If I'm retaliated against…</span>
+              <span class="accordion-icon font-mono text-xl" aria-hidden="true">+</span>
+            </button>
+            <div id="wb-panel-2" class="zine-accordion-panel" hidden role="region" aria-labelledby="wb-acc-2">
+              <p>
+                Document demotions, schedule cuts, harassment, or termination dates. Note witnesses. File
+                complaints with the agency that covers your issue—deadlines are strict.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-5 lg:pt-12 lg:text-right">
+          <span class="zine-badge zine-rotate -rotate-1 bg-accent-lime">State + Federal</span>
+          <h2 id="whistle-heading" class="mt-4 font-display text-3xl uppercase md:text-5xl">
+            Whistleblower
+          </h2>
+          <p class="mt-2 font-scribble text-2xl md:text-3xl">See Something, Say Something.</p>
+        </div>
+      </section>
+
+      <!-- Checklist -->
+      <section id="checklist" aria-labelledby="checklist-heading" class="mb-20 scroll-mt-28 border-t-4 border-black pt-16">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <span class="zine-badge bg-accent-yellow">Interactive</span>
+            <h2 id="checklist-heading" class="mt-4 font-display text-3xl uppercase md:text-5xl">
+              Know Your Rights Checklist
+            </h2>
+            <p class="mt-2 max-w-xl text-base md:text-lg">
+              Tick what you already know. Progress saves in your browser—come back anytime.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-6 border-4 border-black bg-white p-2 shadow-zine" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Checklist progress">
+          <div id="checklist-progress" class="h-6 bg-accent-yellow transition-all duration-300" style="width: 0%"></div>
+        </div>
+        <p id="checklist-progress-text" class="zine-label mt-2">0 / 10 rights locked in (0%)</p>
+
+        <div id="checklist-items" class="mt-8 space-y-4"></div>
+
+        <p
+          id="checklist-complete"
+          hidden
+          class="mt-8 border-4 border-black bg-accent-lime p-6 font-display text-xl uppercase shadow-zine"
+        >
+          ★ All 10 locked in. Photocopy this zine for a coworker.
+        </p>
+      </section>
+
+      <!-- Quiz -->
+      <section id="quiz" aria-labelledby="quiz-heading" class="mb-20 scroll-mt-28 border-t-4 border-black pt-16">
+        <span class="zine-badge bg-accent-blue">Quiz</span>
+        <h2 id="quiz-heading" class="mt-4 font-display text-3xl uppercase md:text-5xl">Street Law Quiz</h2>
+        <p class="mt-2 max-w-xl text-base md:text-lg">
+          Six questions. Submit when done. Explanations point you back to each section.
+        </p>
+        <p id="quiz-last-score" class="zine-label mt-2 text-black/70"></p>
+
+        <form id="quiz-form" class="mt-8">
+          <div id="quiz-questions"></div>
+          <div class="flex flex-wrap gap-4">
+            <button type="submit" class="zine-btn bg-black text-accent-yellow hover:bg-accent-yellow hover:text-black">
+              See my score
+            </button>
+            <button type="button" id="quiz-reset" class="zine-btn">Reset quiz</button>
+          </div>
+        </form>
+
+        <div id="quiz-results" hidden class="mt-10" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t-4 border-black bg-black text-newsprint px-4 py-12">
+      <div class="mx-auto max-w-6xl">
+        <p class="font-display text-lg uppercase">Disclaimer</p>
+        <p class="mt-2 max-w-3xl text-sm leading-relaxed opacity-90">
+          This zine is for worker education only. It is <strong>not legal advice</strong>. Laws change;
+          exceptions apply. For your situation, contact a qualified attorney or government agency.
+        </p>
+        <nav class="mt-8" aria-label="External resources">
+          <p class="zine-label text-accent-yellow">Resources</p>
+          <ul class="mt-3 flex flex-wrap gap-4 text-sm">
+            <li>
+              <a
+                href="https://www.dol.gov/agencies/whd/fmla"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="underline hover:text-accent-yellow focus-visible:outline focus-visible:ring-2 focus-visible:ring-accent-yellow"
+                >DOL — FMLA</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.nlrb.gov/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="underline hover:text-accent-yellow"
+                >NLRB</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.eeoc.gov/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="underline hover:text-accent-yellow"
+                >EEOC</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.dli.pa.gov/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="underline hover:text-accent-yellow"
+                >PA Dept. of Labor & Industry</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.whistleblowers.gov/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="underline hover:text-accent-yellow"
+                >Whistleblower.gov</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <p class="mt-8 font-scribble text-accent-lime text-xl">Copy. Share. Organize.</p>
+        <p class="mt-2 zine-label opacity-60">© Worker Rights Zine — photocopy freely</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

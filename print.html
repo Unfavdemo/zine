@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Worker rights zine — one-page print handout. FMLA, civic duty, NLRA, whistleblower."
+    />
+    <title>Worker Rights Zine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;600;700&family=Permanent+Marker&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="zine-grain print-one-page">
+    <div class="print-toolbar no-print">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <span class="font-display text-xs uppercase">One page · all 4 laws</span>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" onclick="window.print()" class="zine-btn bg-black text-accent-yellow">
+            Print / Save PDF
+          </button>
+          <a href="/" class="zine-btn">Full interactive site</a>
+        </div>
+      </div>
+      <p class="mt-2 text-sm leading-snug border-2 border-black bg-white px-3 py-2 max-w-2xl">
+        <strong>Remove the date, URL, and page number:</strong> In the print dialog, open
+        <strong>More settings</strong> and turn <strong>off “Headers and footers”</strong>
+        (Chrome/Edge). Also enable <strong>Background graphics</strong> for colors.
+      </p>
+    </div>
+
+    <div class="one-page-sheet">
+      <header class="one-page-hero">
+        <p class="zine-label inline-block bg-black text-accent-yellow px-1 py-0.5 text-[6pt] -rotate-1">
+          Issue №1 — Not Legal Advice
+        </p>
+        <h1 class="mt-1">
+          YOUR JOB. YOUR RIGHTS.
+          <span class="font-scribble text-accent-red"> NO FINE PRINT.</span>
+        </h1>
+        <p class="hero-sub">
+          Four laws every worker should know. Photocopy &amp; share.
+        </p>
+      </header>
+
+      <main id="main-content" class="one-page-grid" aria-label="Employment rights summary">
+        <!-- FMLA -->
+        <article id="fmla" class="one-page-law" data-accent="yellow">
+          <div class="one-page-law-head">
+            <span class="one-page-chip">Federal</span>
+            <h2>FMLA</h2>
+          </div>
+          <p class="one-page-law-tag">Life Happens. Your Job Can Wait.</p>
+          <ul>
+            <li><strong>Who:</strong> Employers with <strong>50+ employees</strong> within 75 miles.</li>
+            <li><strong>Leave:</strong> Up to <strong>12 weeks/year</strong>, <strong>unpaid</strong> but <strong>job-protected</strong>—same or equivalent job when you return.</li>
+            <li><strong>Reasons:</strong> New child (birth/adoption/foster); your serious health condition; care for spouse, child, or parent; qualifying military family events.</li>
+            <li><strong>Serious health condition:</strong> Often includes hospital care, ongoing treatment, pregnancy/complications—get medical documentation.</li>
+            <li><strong>Eligibility:</strong> ~12 months employed + <strong>1,250 hours</strong> in the past 12 months.</li>
+            <li>Give employer <strong>notice</strong> when practical; they may require using paid sick/vacation at the same time.</li>
+            <li><strong>Military caregiver leave:</strong> Up to <strong>26 weeks</strong> in a single period for certain service-related injuries.</li>
+          </ul>
+          <p class="law-quick"><strong>Quick:</strong> Intermittent leave (part days) may be allowed. Health benefits must continue on same terms during leave.</p>
+          <p class="law-warn">[Watch] Federal FMLA does not guarantee pay—check PA paid family leave. DOL: 1-866-487-9243</p>
+        </article>
+
+        <!-- Civic Duty -->
+        <article id="civic" class="one-page-law" data-accent="red">
+          <div class="one-page-law-head">
+            <span class="one-page-chip">PA</span>
+            <h2>Civic Duty</h2>
+          </div>
+          <p class="one-page-law-tag">Democracy Over Desk Jobs.</p>
+          <ul>
+            <li><strong>PA law:</strong> Employers <strong>cannot fire, discipline, demote, cut hours, or threaten</strong> you for civic-duty absences.</li>
+            <li><strong>Jury duty:</strong> Protected when summoned—do not let bosses pressure you to skip court.</li>
+            <li><strong>Crime victims &amp; witnesses:</strong> Protected for subpoenas, hearings, and required court appearances.</li>
+            <li>Employers may ask for proof of jury service or court dates—they <strong>still cannot retaliate</strong>.</li>
+            <li><strong>Paper trail:</strong> Summons, proof of service, subpoenas, docket sheets, mileage records, boss texts/emails.</li>
+            <li>Write down <strong>who said what and when</strong> if you are harassed about civic leave.</li>
+            <li>You should not be punished with worse shifts or “make-up” work solely because you served on a jury.</li>
+          </ul>
+          <p class="law-quick"><strong>Quick:</strong> Tell HR in writing when you will be out. Keep copies of everything you submit.</p>
+          <p class="law-warn">[Watch] Remedies may include reinstatement or back pay. PA DLI · dli.pa.gov</p>
+        </article>
+
+        <!-- NLRA -->
+        <article id="nlra" class="one-page-law" data-accent="blue">
+          <div class="one-page-law-head">
+            <span class="one-page-chip">Federal</span>
+            <h2>NLRA</h2>
+          </div>
+          <p class="one-page-law-tag">The Power of the Watercooler.</p>
+          <ul>
+            <li>Covers <strong>most private-sector workers</strong>—<strong>union or not</strong>.</li>
+            <li><strong>Concerted activity:</strong> Acting together (or one worker on behalf of others) about pay, benefits, safety, or organizing.</li>
+            <li><strong>Protected:</strong> Coworkers comparing wages and planning next steps; group safety complaints; talking about forming a union.</li>
+            <li><strong>Often OK:</strong> Discussing pay and conditions in break rooms or online among employees.</li>
+            <li><strong>Usually not protected:</strong> Solo rants with no group goal; many <strong>supervisors</strong> and independent contractors.</li>
+            <li><strong>Illegal retaliation:</strong> Firing, threats, surveillance, unfair discipline, or cutting hours after protected activity.</li>
+            <li>File an <strong>unfair labor practice</strong> charge with the NLRB—<strong>deadlines are short</strong> (often ~6 months).</li>
+          </ul>
+          <p class="law-quick"><strong>Quick:</strong> Employer cannot ban wage talk in many cases. You can hand out union flyers off-clock in non-work areas.</p>
+          <p class="law-warn">[Watch] nlrb.gov · 1-844-762-NLRB</p>
+        </article>
+
+        <!-- Whistleblower -->
+        <article id="whistleblower" class="one-page-law" data-accent="lime">
+          <div class="one-page-law-head">
+            <span class="one-page-chip">Fed + State</span>
+            <h2>Whistleblower</h2>
+          </div>
+          <p class="one-page-law-tag">See Something, Say Something.</p>
+          <ul>
+            <li><strong>Federal &amp; PA laws</strong> protect reporting illegal conduct to the <strong>right agency</strong>—not only your manager.</li>
+            <li><strong>Examples:</strong> OSHA (safety), SEC/CFTC/Sarbanes-Oxley (financial fraud), EPA (environment), Medicare/Medicaid fraud (False Claims Act).</li>
+            <li>Internal hotlines do <strong>not</strong> replace your right to contact the government in many cases.</li>
+            <li><strong>Retaliation banned:</strong> Termination, harassment, demotion, blacklisting, or hostile scheduling after a protected report.</li>
+            <li>Keep a <strong>personal timeline</strong>: what you saw, what you reported, to whom, dates, witnesses, and every retaliation step.</li>
+            <li>Store copies off work devices when possible (personal email, paper folder).</li>
+            <li><strong>OSHA retaliation:</strong> Generally file with OSHA within <strong>30 days</strong> of adverse action.</li>
+          </ul>
+          <p class="law-quick"><strong>Quick:</strong> You may qualify for whistleblower rewards in some fraud cases. Lawyers can help evaluate claims.</p>
+          <p class="law-warn">[Watch] Deadlines vary by law—start at whistleblowers.gov immediately</p>
+        </article>
+      </main>
+
+      <footer class="one-page-footer">
+        <p class="footer-title">Disclaimer — education only, not legal advice</p>
+        <p class="footer-links">
+          <a href="https://www.dol.gov/agencies/whd/fmla" class="text-accent-yellow">DOL/FMLA</a>
+          <a href="https://www.nlrb.gov/" class="text-accent-yellow">NLRB</a>
+          <a href="https://www.dli.pa.gov/" class="text-accent-yellow">PA DLI</a>
+          <a href="https://www.whistleblowers.gov/" class="text-accent-yellow">Whistleblowers.gov</a>
+          <a href="https://www.eeoc.gov/" class="text-accent-yellow">EEOC</a>
+        </p>
+        <p class="footer-tagline">Copy · Share · Organize</p>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/print-main.js"></script>
+  </body>
+</html>

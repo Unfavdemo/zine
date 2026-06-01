@@ -1,0 +1,241 @@
+/* One-page zine — content-hugging boxes, page space between sections only */
+
+.print-toolbar {
+  @apply sticky top-0 z-[60] border-b-4 border-black bg-accent-yellow px-4 py-3 shadow-zine;
+}
+
+.print-one-page {
+  @apply bg-neutral-400 py-6;
+}
+
+.one-page-sheet {
+  width: 8.5in;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.12in;
+  @apply border-4 border-black bg-newsprint shadow-zine;
+}
+
+/* Screen: approximate letter height; print uses same logic */
+@media screen {
+  .one-page-sheet {
+    min-height: 11in;
+  }
+}
+
+.one-page-hero {
+  flex-shrink: 0;
+  @apply border-b-4 border-black bg-accent-yellow px-4 py-3;
+}
+
+.one-page-hero h1 {
+  @apply font-display text-[22pt] uppercase leading-[0.95];
+}
+
+.one-page-hero .hero-sub {
+  @apply mt-1 text-[9pt] font-semibold leading-snug;
+}
+
+.one-page-hero .zine-label {
+  @apply text-[7pt];
+}
+
+/* 2×2 grid — equal-height panels, content fills each box */
+.one-page-grid {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  align-items: stretch;
+  gap: 0.12in;
+  padding: 0 0.14in;
+  min-height: 0;
+}
+
+.one-page-law {
+  @apply border-4 border-black bg-white shadow-zine flex flex-col h-full;
+  padding: 0.09in 0.09in 0.07in;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.one-page-law[data-accent='yellow'] {
+  @apply border-l-[8px] border-l-accent-yellow;
+}
+.one-page-law[data-accent='red'] {
+  @apply border-l-[8px] border-l-accent-red;
+}
+.one-page-law[data-accent='blue'] {
+  @apply border-l-[8px] border-l-accent-blue;
+}
+.one-page-law[data-accent='lime'] {
+  @apply border-l-[8px] border-l-accent-lime;
+}
+
+.one-page-law-head {
+  @apply flex flex-wrap items-center gap-x-2 border-b-2 border-black pb-1 mb-1;
+}
+
+.one-page-law-head h2 {
+  @apply font-display text-[12pt] uppercase leading-none;
+}
+
+.one-page-law-tag {
+  @apply font-scribble text-[9.5pt] leading-tight text-accent-red mb-1;
+}
+
+.one-page-law[data-accent='blue'] .one-page-law-tag {
+  @apply text-accent-blue;
+}
+
+.one-page-chip {
+  @apply font-mono text-[7pt] uppercase tracking-wide border-2 border-black px-1.5 py-0.5;
+}
+
+.one-page-law[data-accent='yellow'] .one-page-chip {
+  @apply bg-accent-yellow;
+}
+.one-page-law[data-accent='red'] .one-page-chip {
+  @apply bg-accent-red text-white border-black;
+}
+.one-page-law[data-accent='blue'] .one-page-chip {
+  @apply bg-accent-blue;
+}
+.one-page-law[data-accent='lime'] .one-page-chip {
+  @apply bg-accent-lime;
+}
+
+.one-page-law ul {
+  @apply list-disc pl-3 m-0 flex-1;
+  font-size: 7.5pt;
+  line-height: 1.28;
+}
+
+.one-page-law ul li + li {
+  margin-top: 0.032in;
+}
+
+.one-page-law .law-quick {
+  @apply mt-1 pt-1 border-t border-dashed border-black/50 shrink-0;
+  font-size: 7pt;
+  line-height: 1.25;
+}
+
+.one-page-law .law-warn {
+  @apply mt-1 pt-1 font-mono text-[6.5pt] uppercase border-t-2 border-black leading-tight shrink-0;
+}
+
+.one-page-footer {
+  flex-shrink: 0;
+  @apply border-t-4 border-black bg-black text-newsprint px-4 py-2.5;
+  font-size: 8pt;
+  line-height: 1.35;
+}
+
+.one-page-footer .footer-title {
+  @apply font-display uppercase text-[9pt] text-accent-yellow;
+}
+
+.one-page-footer .footer-links {
+  @apply mt-1 flex flex-wrap gap-x-3 gap-y-0.5 underline;
+}
+
+.one-page-footer .footer-tagline {
+  @apply mt-1.5 font-scribble text-accent-lime text-[10pt];
+}
+
+@media screen and (max-width: 640px) {
+  .one-page-sheet {
+    width: 100%;
+    min-height: auto;
+    justify-content: flex-start;
+  }
+
+  .one-page-grid {
+    grid-template-columns: 1fr;
+    padding: 0.16in;
+  }
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  body.print-one-page {
+    background: white !important;
+    padding: 0 !important;
+  }
+
+  .zine-grain::before {
+    opacity: 0.04 !important;
+  }
+
+  @page {
+    size: letter portrait;
+    margin: 0.25in;
+  }
+
+  .one-page-sheet {
+    width: 100% !important;
+    min-height: 10.2in !important;
+    height: 10.2in !important;
+    justify-content: space-between !important;
+    gap: 0.1in !important;
+    box-shadow: none !important;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .one-page-hero {
+    padding: 0.12in 0.16in !important;
+  }
+
+  .one-page-hero h1 {
+    font-size: 20pt !important;
+  }
+
+  .one-page-grid {
+    flex: 1 1 auto !important;
+    align-items: stretch !important;
+    grid-template-rows: 1fr 1fr !important;
+    gap: 0.1in !important;
+    padding: 0 0.12in !important;
+  }
+
+  .one-page-law {
+    height: 100% !important;
+    padding: 0.08in !important;
+    box-shadow: 3px 3px 0 0 #000 !important;
+  }
+
+  .one-page-law ul {
+    font-size: 7pt !important;
+  }
+
+  .one-page-law .law-quick {
+    font-size: 6.5pt !important;
+  }
+
+  .one-page-law .law-warn {
+    font-size: 6pt !important;
+  }
+
+  .one-page-footer {
+    padding: 0.12in 0.16in !important;
+  }
+}
